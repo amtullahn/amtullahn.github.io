@@ -6,6 +6,7 @@ import { BlogSection } from "./components/BlogSection";
 import { ProjectsSection } from "./components/ProjectsSection";
 import { PhotographySection } from "./components/PhotographySection";
 import { FlipbookSection } from "./components/FlipbookSection";
+import { ContactSection } from "./components/ContactSection";
 import { Footer } from "./components/Footer";
 
 export default function App() {
@@ -18,7 +19,8 @@ export default function App() {
         <ProjectsSection />
         <PhotographySection />
         <BlogSection />
-        <FlipbookSection />
+        <ContactSection />
+        {/* <FlipbookSection /> */}
       </main>
       <Footer />
     </div>

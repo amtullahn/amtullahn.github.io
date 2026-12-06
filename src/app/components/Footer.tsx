@@ -13,9 +13,9 @@ const scrollTo = (id: string) =>
 
 const NAV = [
   { label: "About",    action: () => scrollTo("about") },
-  { label: "Blog",     action: () => window.open("https://substack.com/@braindumpdigest", "_blank") },
+  { label: "Blog",     action: () => window.open("https://substack.com/@tullstellsall", "_blank") },
   { label: "Projects", action: () => scrollTo("projects") },
-  { label: "Flipbook", action: () => scrollTo("flipbook") },
+  { label: "Contact",  action: () => scrollTo("contact") },
 ];
 
 export function Footer() {

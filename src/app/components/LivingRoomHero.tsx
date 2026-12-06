@@ -36,7 +36,7 @@ const FRAMES = [
   {
     id: "blog", label: "Blog", icon: penlineSvg,
     border: P.terra, bg: "#FEF2EB", rotation: 3, dy: -7,
-    onClick: () => window.open("https://substack.com/@braindumpdigest", "_blank"),
+    onClick: () => window.open("https://substack.com/@tullstellsall", "_blank"),
     external: true,
   },
   {

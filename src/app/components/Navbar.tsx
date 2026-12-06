@@ -78,6 +78,24 @@ export function Navbar() {
             <Download size={13} strokeWidth={2.5} />
             <span>Resume</span>
           </a>
+
+          {/* Contact */}
+          <button
+            onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
+            className="hidden sm:block transition-opacity duration-200 hover:opacity-75"
+            style={{
+              background: "none",
+              border: "none",
+              cursor: "pointer",
+              color: "#173A2B",
+              fontSize: "0.78rem",
+              fontFamily: "Nunito, sans-serif",
+              fontWeight: "700",
+              padding: 0,
+            }}
+          >
+            Contact
+          </button>
         </div>
       </div>
     </nav>
