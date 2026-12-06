@@ -33,12 +33,12 @@ const FRAMES = [
     border: P.forest, bg: P.tan, rotation: -4, dy: 6,
     onClick: () => scrollTo("about"), external: false,
   },
-  // {
-  //   id: "blog", label: "Blog", icon: penlineSvg,
-  //   border: P.terra, bg: "#FEF2EB", rotation: 3, dy: -7,
-  //   onClick: () => window.open("https://substack.com/@braindumpdigest", "_blank"),
-  //   external: true,
-  // },
+  {
+    id: "blog", label: "Blog", icon: penlineSvg,
+    border: P.terra, bg: "#FEF2EB", rotation: 3, dy: -7,
+    onClick: () => window.open("https://substack.com/@tullstellsall", "_blank"),
+    external: true,
+  },
   {
     id: "projects", label: "Projects", icon: projectsSvg,
     border: P.sage, bg: "#EEF3F0", rotation: -2, dy: 5,
