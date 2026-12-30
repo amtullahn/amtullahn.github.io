@@ -46,7 +46,7 @@ export function ContactSection() {
             marginBottom: "clamp(36px, 5vw, 56px)",
           }}
         >
-          Let&apos;s Connect
+          Get in touch
         </h2>
 
         <div className="grid grid-cols-1 lg:grid-cols-[0.78fr_1.22fr] gap-6 lg:gap-8 items-stretch">
@@ -70,10 +70,10 @@ export function ContactSection() {
                   marginBottom: "18px",
                 }}
               >
-                Let&apos;s start a conversation.
+                Let&apos;s build something together.
               </h2>
               <p style={{ opacity: 0.68, lineHeight: "1.75", maxWidth: "430px", fontSize: "0.95rem" }}>
-                For collaborations, project ideas, or just a thoughtful hello—there&apos;s a few easy ways to reach me.
+                Whether you're looking to collaborate, discuss a project idea, or you're dropping by to say hello — I'd love to hear from you! 
               </p>
             </div>
 

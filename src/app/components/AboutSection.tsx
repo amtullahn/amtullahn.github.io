@@ -18,9 +18,6 @@ const SKILLS = [
   { category: "Currently Exploring", items: ["WebGL", "Accessibility (WCAG)", "Design Systems"] },
 ];
 
-
-
-
 export function AboutSection() {
   return (
     <section
@@ -114,15 +111,33 @@ export function AboutSection() {
               </h4>
               <div style={{ color: "#3D5248", fontSize: "0.92rem", lineHeight: "1.85" }}>
                 <p style={{ marginBottom: "14px" }}>
-                 I’m a software engineer who enjoys building thoughtful, well-designed digital experiences, mostly with React and TypeScript.
+                 I’m a software engineer and I like building thoughtful, well-designed digital experiences using React and TypeScript.
                 </p>
                 <p style={{ marginBottom: "14px" }}>
-                  I’m especially drawn to problems that sit at the intersection of technology and people. That shows up in my work building customer-facing platforms, improving developer workflows, and mentoring newer engineers. I’m happiest when I’m learning something new and helping someone else do the same.
+                  I’m especially drawn to problems that sit at the intersection of technology and people. That shows up in my current work building customer-facing loyalty rewards platforms, improving developer workflows, and mentoring newer engineers. I’m happiest when I’m learning something new and helping someone else do the same.
                 </p>
-                <p style={{ marginBottom: "14px" }}>When I’m not coding, I’m probably deep in a creative rabbit hole! I like making travel videos, turning ideas into side projects, reading, and exploring new places.</p>
+                <p style={{ marginBottom: "14px" }}>When I’m not coding, I’m probably deep in a creative rabbit hole! I like making travel videos, volunteering within my local community (linking below some organizations I'm involved with if you'd like to get involved too!) andmaking ideas come to life using my cricut, reading, and exploring new places.</p>
                
                 <p>If you’re here to collaborate, talk tech, swap book/podcast recs, or just see what I’m up to, welcome!</p>
               </div>
+            </div>
+
+            {/* Spotify playlist */}
+            <div>
+              <h4 style={{ fontFamily: "'Fraunces', serif", color: FOREST,
+                fontSize: "1.1rem", marginBottom: "14px" }}>
+               Coding Fuel 
+              </h4>
+              <iframe
+                title="Amtullah's Spotify playlist"
+                src="https://open.spotify.com/embed/playlist/1UKfszdFdwp7Ug1cj5N6x9?utm_source=generator"
+                width="100%"
+                height="352"
+                style={{ border: 0, borderRadius: "12px" }}
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                allowFullScreen
+                loading="lazy"
+              />
             </div>
 
             {/* Skills */}
